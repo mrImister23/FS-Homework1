@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">My<span>Profile</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">ประวัติ</a></li>
+        <li><a href="contact.html" class="active">ติดต่อ</a></li>
+        <li><button class="theme-btn" id="themeBtn" title="สลับโหมดมืด/สว่าง">🌙</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="page-head">
+      <h1>ติดต่อผม</h1>
+      <p>มีคำถามหรืออยากพูดคุย ส่งข้อความหาผมได้เลยครับ</p>
+    </section>
+
+    <section class="contact-wrap">
+      <!-- ข้อมูลติดต่อ -->
+      <div class="card contact-info">
+        <h2 style="margin-bottom:20px">ช่องทางติดต่อ</h2>
+        <div class="item">
+          <div class="icon">📧</div>
+          <div><strong>อีเมล</strong><div class="muted">-</div></div>
+        </div>
+        <div class="item">
+          <div class="icon">📱</div>
+          <div><strong>โทรศัพท์</strong><div class="muted">-</div></div>
+        </div>
+        <div class="item">
+          <div class="icon">📍</div>
+          <div><strong>ที่อยู่</strong><div class="muted">-</div></div>
+        </div>
+      </div>
+
+      <!-- ฟอร์มติดต่อ -->
+      <form class="card" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">ชื่อ-นามสกุล <span class="req">*</span></label>
+            <input type="text" id="name" placeholder="กรอกชื่อ-นามสกุล">
+            <small class="error-msg"></small>
+          </div>
+          <div class="form-group">
+            <label for="email">อีเมล <span class="req">*</span></label>
+            <input type="email" id="email" placeholder="example@email.com">
+            <small class="error-msg"></small>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">เบอร์โทรศัพท์ <span class="req">*</span></label>
+            <input type="tel" id="phone" placeholder="0812345678" maxlength="10">
+            <small class="error-msg"></small>
+          </div>
+          <div class="form-group">
+            <label for="subject">หัวข้อ <span class="req">*</span></label>
+            <select id="subject">
+              <option value="">-- เลือกหัวข้อ --</option>
+              <option value="general">สอบถามทั่วไป</option>
+              <option value="work">ติดต่องาน</option>
+              <option value="other">อื่น ๆ</option>
+            </select>
+            <small class="error-msg"></small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">ข้อความ <span class="req">*</span></label>
+          <textarea id="message" placeholder="พิมพ์ข้อความของคุณ..." maxlength="500"></textarea>
+          <div class="char-count"><span id="charCount">0</span>/500</div>
+          <small class="error-msg"></small>
+        </div>
+
+        <button type="submit" class="btn">ส่งข้อความ</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> My Profile · ทำด้วย HTML / CSS / JavaScript
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ประวัติส่วนตัว</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">My<span>Profile</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">ประวัติ</a></li>
+        <li><a href="contact.html">ติดต่อ</a></li>
+        <li><button class="theme-btn" id="themeBtn" title="สลับโหมดมืด/สว่าง">🌙</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <img src="images/avatar.jpg" alt="รูปโปรไฟล์" class="avatar">
+      <div>
+        <span class="hello">สวัสดีครับ 👋 ผมชื่อ</span>
+        <h1>ชื่อ นามสกุล</h1>
+        <div class="typing" id="typing"></div>
+        <p class="bio">
+          นักศึกษาที่สนใจด้านการพัฒนาเว็บไซต์ ชอบเรียนรู้เทคโนโลยีใหม่ ๆ
+          และสนุกกับการสร้างสิ่งต่าง ๆ ด้วยการเขียนโปรแกรม
+        </p>
+        <a href="contact.html" class="btn">ติดต่อผม</a>
+      </div>
+    </section>
+
+    <!-- Personal info + Education -->
+    <section class="section grid-2">
+      <div class="card">
+        <h2>ข้อมูลส่วนตัว</h2>
+        <ul class="info-list">
+          <li><span class="label">ชื่อเล่น</span><span>-</span></li>
+          <li><span class="label">วันเกิด</span><span>-</span></li>
+          <li><span class="label">อายุ</span><span id="age">-</span></li>
+          <li><span class="label">สัญชาติ</span><span>ไทย</span></li>
+          <li><span class="label">ที่อยู่</span><span>-</span></li>
+          <li><span class="label">อีเมล</span><span>-</span></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>การศึกษา</h2>
+        <ul class="timeline">
+          <li>
+            <div class="year">ปัจจุบัน</div>
+            <strong>ระดับปริญญาตรี</strong>
+            <div class="muted">ชื่อมหาวิทยาลัย / คณะ / สาขา</div>
+          </li>
+          <li>
+            <div class="year">มัธยมศึกษาตอนปลาย</div>
+            <strong>ชื่อโรงเรียน</strong>
+            <div class="muted">แผนการเรียน</div>
+          </li>
+          <li>
+            <div class="year">มัธยมศึกษาตอนต้น</div>
+            <strong>ชื่อโรงเรียน</strong>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Skills + Hobbies -->
+    <section class="section grid-2">
+      <div class="card">
+        <h2>ทักษะ</h2>
+        <div class="skill">
+          <div class="skill-head"><span>HTML</span><span>80%</span></div>
+          <div class="bar"><div class="bar-fill" data-level="80"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>CSS</span><span>70%</span></div>
+          <div class="bar"><div class="bar-fill" data-level="70"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>JavaScript</span><span>60%</span></div>
+          <div class="bar"><div class="bar-fill" data-level="60"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>Python</span><span>55%</span></div>
+          <div class="bar"><div class="bar-fill" data-level="55"></div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>งานอดิเรก</h2>
+        <div class="tags">
+          <span class="tag">🎮 เล่นเกม</span>
+          <span class="tag">🎵 ฟังเพลง</span>
+          <span class="tag">💻 เขียนโปรแกรม</span>
+          <span class="tag">🎬 ดูหนัง</span>
+          <span class="tag">📚 อ่านหนังสือ</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> My Profile · ทำด้วย HTML / CSS / JavaScript
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
